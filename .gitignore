@@ -1,0 +1,8 @@
+node_modules/
+research/
+data/
+downloads/
+dist/
+*.log
+test-output/
+验证记录.md

@@ -1,0 +1,9 @@
+{
+  "name": "xuexi-drive",
+  "version": "0.1.0",
+  "private": true,
+  "description": "学习通课程资料与章节课件批量下载",
+  "scripts": {"start": "node server.js", "test": "node --test test/*.test.js"},
+  "engines": {"node": ">=22"},
+  "dependencies": {"linkedom": "0.18.15", "playwright-core": "1.65.2"}
+}
